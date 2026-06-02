@@ -3,8 +3,8 @@
 <div class="container text-center">
   <div class="row">
     @for (product of data; track product.id) {
-  <div class="col">
-      <app-itemcard [Item]="product"></app-itemcard>
+<div class="col-lg-3 col-md-6 mb-4">
+      <app-itemcard [Item]="product" ></app-itemcard> 
     </div>
    
 } @empty {
@@ -14,4 +14,4 @@
   </div>
 </div>
 
-
+<app-footer></app-footer>

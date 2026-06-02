@@ -11,6 +11,6 @@ export class Serviceapi {
     return this.http.get("https://dummyjson.com/products/category/fragrances?limit=100");
   }
   getPerfumeItemsById(id:any){
-    return this.http.get(`https://dummyjson.com/products/category/fragrances?limit=100/${id}`)
+    return this.http.get(`https://dummyjson.com/products/${id}`)
   }
 }

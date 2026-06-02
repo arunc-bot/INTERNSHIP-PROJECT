@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
 import { Caoursel } from "../caoursel/caoursel";
 import { Cards } from "../cards/cards";
-import { Products } from "../products/products";
+import { RouterLink } from "@angular/router";
+import { Footer } from "../footer/footer";
+
 
 @Component({
   selector: 'app-home',
-  imports: [Caoursel, Cards, Products],
+  imports: [Caoursel, Cards, RouterLink, Footer],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })

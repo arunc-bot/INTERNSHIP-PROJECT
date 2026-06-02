@@ -1,0 +1,47 @@
+.card.perfume-card {
+  background: linear-gradient(
+    to bottom right,
+    #fffaf0,
+    #f8e7c9
+  ) !important;
+
+  border: none !important;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card.perfume-card:hover {
+  transform: translateY(-10px);
+}
+
+.perfume-image {
+  height: 250px;
+  object-fit: contain;
+  padding: 20px;
+  background: transparent;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-text {
+  color: #555;
+}
+
+.price {
+  color: #c59d5f;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.btn-dark {
+  border-radius: 10px;
+}

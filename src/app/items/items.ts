@@ -2,10 +2,11 @@ import { ChangeDetectorRef, Component,OnInit} from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Itemcard } from "../itemcard/itemcard";
 import { Serviceapi } from '../serviceapi';
+import { Footer } from "../footer/footer";
 
 @Component({
   selector: 'app-items',
-  imports: [CommonModule, Itemcard],
+  imports: [CommonModule, Itemcard, Footer],
   templateUrl: './items.html',
   styleUrl: './items.css',
 })

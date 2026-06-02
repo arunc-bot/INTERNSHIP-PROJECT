@@ -2,10 +2,11 @@ import { ChangeDetectorRef, Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Serviceapi } from '../serviceapi';
 import { CommonModule } from '@angular/common'; 
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-productdetails',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './productdetails.html',
   styleUrl: './productdetails.css',
 })

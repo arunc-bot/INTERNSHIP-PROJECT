@@ -1,0 +1,8 @@
+.carousel-item img {
+
+  height: 650px;
+
+  object-fit: cover;
+
+  border-radius: 20px;
+}
