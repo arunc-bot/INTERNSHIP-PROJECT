@@ -1,129 +1,55 @@
+<div class="container py-5" *ngIf="product">
 
+  <a routerLink="/items" class="btn btn-outline-dark mb-4">
+    ← Back
+  </a>
 
-  <div class="container py-5">
+  <div class="product-card">
 
-    <div class="row luxury-card align-items-center">
+    <div class="row align-items-center">
 
-      <!-- LEFT SIDE -->
-      <div class="col-lg-6 p-5 text-center image-wrapper">
-
-        <div class="main-image-box">
-
-          <img
-            [src]="product.thumbnail"
-            class="main-image"
-            alt=""
-          >
-
-        </div>
-
-        <!-- IMAGE GALLERY -->
-        <div class="gallery mt-4">
-
-          <img
-            *ngFor="let img of product.images"
-            [src]="img"
-            class="gallery-img"
-          >
-
-        </div>
-
+      
+      <div class="col-md-6 text-center">
+        <img
+          [src]="product.thumbnail"
+          class="product-image"
+          alt=""
+        >
       </div>
 
-      <!-- RIGHT SIDE -->
-      <div class="col-lg-6 p-5 details-section">
+     
+      <div class="col-md-6">
 
-        <span class="premium-badge">
-          PREMIUM COLLECTION
-        </span>
-
-        <h1 class="product-title mt-4">
+        <h1 class="product-title">
           {{ product.title }}
         </h1>
 
-        <!-- RATING -->
-        <div class="rating-box mt-3">
+        <p class="category">
+          {{ product.category }}
+        </p>
 
-          <span class="stars">
-            ★★★★★
-          </span>
+        <h2 class="price">
+          ₹{{ product.price }}
+        </h2>
 
-          <span class="rating-text">
-            {{ product.rating }} Rating
-          </span>
-
-        </div>
-
-        <!-- PRICE -->
-        <div class="price-box mt-4">
-
-          <span class="old-price">
-            ${{ product.price + 50 }}
-          </span>
-
-          <h2 class="new-price">
-            ${{ product.price }}
-          </h2>
-
-        </div>
-
-        <!-- DESCRIPTION -->
-        <p class="description mt-4">
+        <p class="description">
           {{ product.description }}
         </p>
 
-        <!-- FEATURES -->
-        <div class="features mt-4">
-
-          <div class="feature-item">
-            ✔ Long Lasting Fragrance
-          </div>
-
-          <div class="feature-item">
-            ✔ Imported Premium Oils
-          </div>
-
-          <div class="feature-item">
-            ✔ Luxury Gift Packaging
-          </div>
-
-          <div class="feature-item">
-            ✔ Fast Worldwide Delivery
-          </div>
-
+        <div class="product-info">
+          <p><strong>⭐ Rating:</strong> {{ product.rating }}</p>
+          <p><strong>🏷 Brand:</strong> {{ product.brand }}</p>
+          <p><strong>📦 Stock:</strong> {{ product.stock }}</p>
         </div>
 
-        <!-- BUTTONS -->
-        <div class="button-group mt-5">
-
-          <button class="btn buy-btn">
-            Buy Now
-          </button>
-
-          <button class="btn cart-btn">
+        <div class="mt-4">
+          <button class="btn btn-dark me-2">
             Add To Cart
           </button>
 
-        </div>
-
-        <!-- EXTRA INFO -->
-        <div class="extra-info mt-5">
-
-          <div class="info-box">
-            <strong>Brand:</strong>
-            {{ product.brand }}
-          </div>
-
-          <div class="info-box">
-            <strong>Category:</strong>
-            {{ product.category }}
-          </div>
-
-          <div class="info-box">
-            <strong>Stock:</strong>
-            {{ product.stock }} Available
-          </div>
-
+          <button class="btn btn-warning">
+            Buy Now
+          </button>
         </div>
 
       </div>
@@ -131,11 +57,5 @@
     </div>
 
   </div>
-<a
-  routerLink="/items"
-  class="btn btn-dark mb-4"
->
-  ← Back To Products
-</a>
-<div class="luxury-page" *ngIf="product">
-```
+
+</div>
